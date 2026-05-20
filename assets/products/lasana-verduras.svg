@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Lasana de verduras</title>
+  <desc id="desc">A baked tray of vegetable lasagna with visible layers and herbs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#432c1d"/>
+      <stop offset="100%" stop-color="#dfbe9d"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#2a170b" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="250" y="190" width="700" height="410" rx="36" fill="#c38154"/>
+    <rect x="290" y="230" width="620" height="330" rx="24" fill="#ebd2b0"/>
+    <rect x="320" y="268" width="560" height="58" rx="18" fill="#c45139"/>
+    <rect x="320" y="328" width="560" height="44" rx="18" fill="#f0ddb7"/>
+    <rect x="320" y="378" width="560" height="52" rx="18" fill="#8cb652"/>
+    <rect x="320" y="436" width="560" height="44" rx="18" fill="#f0ddb7"/>
+    <rect x="320" y="486" width="560" height="52" rx="18" fill="#c45139"/>
+    <g fill="#5f9f41">
+      <circle cx="420" cy="286" r="10"/>
+      <circle cx="575" cy="402" r="12"/>
+      <circle cx="745" cy="516" r="9"/>
+      <circle cx="660" cy="286" r="8"/>
+    </g>
+  </g>
+</svg>

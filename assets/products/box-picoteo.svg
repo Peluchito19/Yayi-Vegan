@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Box picoteo vegano</title>
+  <desc id="desc">A shareable vegan snack box with dips, crackers, olives and fresh vegetables.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#214d2d"/>
+      <stop offset="100%" stop-color="#f0c96c"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#15311d" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <rect x="220" y="160" width="760" height="460" rx="40" fill="#9c6d42"/>
+    <rect x="255" y="195" width="690" height="390" rx="28" fill="#f3ead7"/>
+    <circle cx="420" cy="315" r="82" fill="#a9543f"/>
+    <circle cx="420" cy="315" r="58" fill="#d2775f"/>
+    <circle cx="620" cy="315" r="82" fill="#7ca24b"/>
+    <circle cx="620" cy="315" r="58" fill="#a4cb6b"/>
+    <circle cx="820" cy="315" r="82" fill="#f1c26b"/>
+    <circle cx="820" cy="315" r="58" fill="#ffd88b"/>
+    <g fill="#6b4426">
+      <rect x="330" y="440" width="85" height="28" rx="14"/>
+      <rect x="435" y="440" width="85" height="28" rx="14"/>
+      <rect x="540" y="440" width="85" height="28" rx="14"/>
+      <rect x="645" y="440" width="85" height="28" rx="14"/>
+      <rect x="750" y="440" width="85" height="28" rx="14"/>
+    </g>
+    <g fill="#628d3d">
+      <ellipse cx="370" cy="510" rx="28" ry="14"/>
+      <ellipse cx="440" cy="520" rx="30" ry="16"/>
+      <ellipse cx="515" cy="508" rx="28" ry="14"/>
+      <ellipse cx="690" cy="516" rx="30" ry="16"/>
+      <ellipse cx="775" cy="505" rx="26" ry="14"/>
+    </g>
+  </g>
+</svg>

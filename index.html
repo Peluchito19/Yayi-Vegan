@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Yayi Vegan: tienda de productos veganos con pedidos directos por WhatsApp en Chile.">
+    <title>Yayi Vegan | Productos veganos por encargo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="site-bg"></div>
+
+    <header class="site-header">
+        <a class="brand" href="#inicio" aria-label="Ir al inicio de Yayi Vegan">
+            <img src="assets/yayi-brand-card.svg" alt="Logo de Yayi Vegan">
+            <div>
+                <span>Yayi Vegan</span>
+                <strong>Sabores vegetales con estilo casero</strong>
+            </div>
+        </a>
+
+        <nav class="site-nav" aria-label="Principal">
+            <a href="#catalogo">Catalogo</a>
+            <a href="#proceso">Como comprar</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <a class="header-link" href="https://api.whatsapp.com/message/BZJYSWDSXADUJ1?autoload=1&app_absent=0" target="_blank" rel="noreferrer">Pedir por WhatsApp</a>
+    </header>
+
+    <main id="inicio">
+        <section class="hero section-shell">
+            <div class="hero-copy">
+                <span class="eyebrow">Cocina vegana para compartir</span>
+                <h1>Comida vegana casera, colorida y lista para pedir por WhatsApp.</h1>
+                <p>
+                    Revisa el catalogo, filtra por antojo o momento del dia y arma tu pedido en minutos.
+                    Todo queda listo para enviarlo directo al chat de Yayi Vegan.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#catalogo">Ver catalogo</a>
+                    <a class="button button-secondary" href="https://www.instagram.com/yayivegan.chile/" target="_blank" rel="noreferrer">Abrir Instagram</a>
+                </div>
+
+                <div class="hero-points">
+                    <article>
+                        <strong>Pedidos rapidos</strong>
+                        <p>Encuentra lo que buscas, suma al carrito y manda el detalle directo por WhatsApp.</p>
+                    </article>
+                    <article>
+                        <strong>Opciones para cada momento</strong>
+                        <p>Hay salados, dulces, combos y productos pensados para compartir o pedir al paso.</p>
+                    </article>
+                    <article>
+                        <strong>Hecho con identidad</strong>
+                        <p>La pagina ahora se ve mas clara, mas consistente con la marca y mucho mas facil de recorrer.</p>
+                    </article>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="logo-card">
+                    <img src="assets/yayi-brand-card.svg" alt="Imagen principal de Yayi Vegan">
+                </div>
+
+                <div class="highlight-card">
+                    <span class="eyebrow">Pide mas facil</span>
+                    <p>La pagina ahora esta pensada para que el cliente llegue, encuentre el producto correcto y escriba con menos friccion.</p>
+                    <ul>
+                        <li>Buscador por nombre, categoria o descripcion</li>
+                        <li>Filtros por tipo de producto y momento de consumo</li>
+                        <li>Pedido directo al WhatsApp con carrito incluido</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="brand-strip section-shell">
+            <article>
+                <span>100% vegetal</span>
+                <p>Sabores pensados para quienes buscan comer rico sin ingredientes de origen animal.</p>
+            </article>
+            <article>
+                <span>Compra guiada</span>
+                <p>El pedido termina en WhatsApp, donde puedes confirmar stock, entrega, retiro o forma de pago.</p>
+            </article>
+            <article>
+                <span>Catalogo mas claro</span>
+                <p>Las fotos, filtros y bloques de navegacion ayudan a decidir mas rapido que en un chat suelto.</p>
+            </article>
+        </section>
+
+        <section class="catalog section-shell" id="catalogo">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">Catalogo Yayi Vegan</span>
+                    <h2>Encuentra algo salado, dulce o para compartir sin perder tiempo.</h2>
+                </div>
+                <p>
+                    Usa el buscador, los filtros dobles y el orden por precio para llegar mas rapido al producto que quieres pedir.
+                </p>
+            </div>
+
+            <div class="catalog-toolbar">
+                <div class="catalog-toolbar__top">
+                    <label class="field-card catalog-search" for="search-input">
+                        <span class="toolbar-label">Buscar producto</span>
+                        <input id="search-input" type="search" placeholder="Ej: brownie, brunch, empanadas">
+                    </label>
+
+                    <label class="field-card catalog-sort" for="sort-select">
+                        <span class="toolbar-label">Ordenar por</span>
+                        <select id="sort-select">
+                            <option value="featured">Recomendados</option>
+                            <option value="price-asc">Precio: menor a mayor</option>
+                            <option value="price-desc">Precio: mayor a menor</option>
+                            <option value="name">Nombre</option>
+                        </select>
+                    </label>
+
+                    <a class="catalog-link" href="https://www.instagram.com/yayivegan.chile/" target="_blank" rel="noreferrer">Ver novedades en Instagram</a>
+                </div>
+
+                <div class="catalog-filters">
+                    <div class="field-card">
+                        <span class="toolbar-label">Filtrar por tipo</span>
+                        <div class="filter-group" id="filter-group" aria-label="Filtros de productos"></div>
+                    </div>
+
+                    <div class="field-card">
+                        <span class="toolbar-label">Filtrar por momento</span>
+                        <div class="filter-group secondary" id="section-filter-group" aria-label="Filtros por momento"></div>
+                    </div>
+                </div>
+
+                <div class="catalog-meta">
+                    <p id="results-copy">8 productos disponibles para pedir hoy.</p>
+                    <button class="button button-ghost" id="reset-filters" type="button">Limpiar filtros</button>
+                </div>
+            </div>
+
+            <div class="catalog-layout">
+                <div class="products-grid" id="product-grid"></div>
+
+                <aside class="cart-panel" id="carrito">
+                    <div class="cart-head">
+                        <div>
+                            <span class="eyebrow">Carrito</span>
+                            <h3>Tu pedido</h3>
+                        </div>
+                        <span class="cart-badge" id="cart-count">0 items</span>
+                    </div>
+
+                    <div class="cart-items" id="cart-items">
+                        <div class="cart-empty">
+                            <strong>Tu carrito esta vacio.</strong>
+                            <p>Agrega productos del catalogo para preparar el mensaje de compra.</p>
+                        </div>
+                    </div>
+
+                    <form class="order-form" id="order-form">
+                        <label>
+                            Nombre
+                            <input id="customer-name" name="customer-name" type="text" placeholder="Ej: Camila">
+                        </label>
+                        <label>
+                            Comuna o sector
+                            <input id="customer-location" name="customer-location" type="text" placeholder="Ej: Santiago Centro">
+                        </label>
+                        <label>
+                            Comentarios del pedido
+                            <textarea id="customer-notes" name="customer-notes" rows="4" placeholder="Horario de entrega, sin cebolla, referencia del domicilio, etc."></textarea>
+                        </label>
+                    </form>
+
+                    <div class="cart-summary">
+                        <div class="cart-total-row">
+                            <span>Subtotal</span>
+                            <strong id="cart-total">$0</strong>
+                        </div>
+                        <p>El pedido se enviara a WhatsApp para coordinar pago, entrega y disponibilidad.</p>
+                        <button class="button button-primary button-block" id="checkout-button" type="button">Enviar pedido por WhatsApp</button>
+                        <button class="button button-ghost button-block" id="clear-cart" type="button">Vaciar carrito</button>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="process section-shell" id="proceso">
+            <div class="section-heading compact">
+                <div>
+                    <span class="eyebrow">Como funciona</span>
+                    <h2>Un flujo claro para elegir, pedir y cerrar la compra sin vueltas.</h2>
+                </div>
+            </div>
+
+            <div class="process-grid">
+                <article>
+                    <span>01</span>
+                    <h3>Exploran el catalogo</h3>
+                    <p>La pagina muestra productos destacados, precios y una presentacion mas clara que un chat suelto.</p>
+                </article>
+                <article>
+                    <span>02</span>
+                    <h3>Arman su carrito</h3>
+                    <p>El cliente suma o quita cantidades sin perderse y deja datos utiles antes de escribir.</p>
+                </article>
+                <article>
+                    <span>03</span>
+                    <h3>Envian el pedido</h3>
+                    <p>El boton genera un mensaje estructurado en WhatsApp para cerrar la venta mas rapido.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="contact-band section-shell" id="contacto">
+            <div>
+                <span class="eyebrow">Contacto directo</span>
+                <h2>Haz tu pedido, consulta disponibilidad o revisa novedades desde los canales oficiales.</h2>
+            </div>
+            <div class="contact-actions">
+                <a class="button button-primary" href="https://api.whatsapp.com/message/BZJYSWDSXADUJ1?autoload=1&app_absent=0" target="_blank" rel="noreferrer">Ir a WhatsApp</a>
+                <a class="button button-secondary" href="https://www.instagram.com/yayivegan.chile/" target="_blank" rel="noreferrer">Ir a Instagram</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a class="brand" href="#inicio" aria-label="Volver al inicio">
+                    <img src="assets/yayi-brand-card.svg" alt="Marca de Yayi Vegan">
+                    <div>
+                        <span>Yayi Vegan</span>
+                        <strong>Pedidos veganos directos desde la web</strong>
+                    </div>
+                </a>
+                <p>Una vitrina mas clara para descubrir productos, comparar opciones y mandar el pedido listo por WhatsApp.</p>
+            </div>
+
+            <div class="footer-column">
+                <span>Explorar</span>
+                <a href="#catalogo">Ver catalogo</a>
+                <a href="#proceso">Como comprar</a>
+                <a href="#carrito">Ir al carrito</a>
+            </div>
+
+            <div class="footer-column">
+                <span>Canales</span>
+                <a href="https://api.whatsapp.com/message/BZJYSWDSXADUJ1?autoload=1&app_absent=0" target="_blank" rel="noreferrer">WhatsApp</a>
+                <a href="https://www.instagram.com/yayivegan.chile/" target="_blank" rel="noreferrer">Instagram</a>
+                <a href="#contacto">Contacto rapido</a>
+            </div>
+
+            <div class="footer-column">
+                <span>Pedido rapido</span>
+                <a href="#catalogo">Buscar productos</a>
+                <a href="#carrito">Revisar pedido</a>
+                <a href="#inicio">Volver arriba</a>
+            </div>
+        </div>
+
+        <div class="site-footer__bottom">
+            <p>Yayi Vegan · Catalogo vegano con pedidos directos por WhatsApp e Instagram.</p>
+            <a href="https://api.whatsapp.com/message/BZJYSWDSXADUJ1?autoload=1&app_absent=0" target="_blank" rel="noreferrer">Escribir ahora</a>
+        </div>
+    </footer>
+
+    <script src="app.js" defer></script>
+</body>
+</html>

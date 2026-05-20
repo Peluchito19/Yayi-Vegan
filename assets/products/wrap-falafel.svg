@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Wrap de falafel fresco</title>
+  <desc id="desc">A fresh wrap with falafel, greens and sauce cut diagonally.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1f5c49"/>
+      <stop offset="100%" stop-color="#dbe6a2"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#164437" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#bg)"/>
+  <circle cx="180" cy="150" r="110" fill="#ffffff" opacity="0.12"/>
+  <ellipse cx="640" cy="430" rx="330" ry="175" fill="#f1efe9" opacity="0.82"/>
+  <g filter="url(#shadow)" transform="translate(350 180) rotate(-12 260 220)">
+    <path d="M110 400L340 40C430 65 495 120 560 220L330 580C250 545 180 490 110 400Z" fill="#f0d8a9"/>
+    <path d="M248 466C325 414 379 347 441 251" fill="none" stroke="#d0b17f" stroke-width="20" stroke-linecap="round"/>
+    <circle cx="360" cy="210" r="40" fill="#6a4a2a"/>
+    <circle cx="430" cy="240" r="38" fill="#6a4a2a"/>
+    <circle cx="300" cy="270" r="34" fill="#6a4a2a"/>
+    <path d="M230 320C300 290 350 300 420 330" fill="none" stroke="#71b958" stroke-width="30" stroke-linecap="round"/>
+    <path d="M250 360C330 346 380 355 455 390" fill="none" stroke="#b5544b" stroke-width="18" stroke-linecap="round"/>
+    <path d="M245 392C330 378 402 388 470 425" fill="none" stroke="#f8f4ea" stroke-width="14" stroke-linecap="round"/>
+  </g>
+</svg>
